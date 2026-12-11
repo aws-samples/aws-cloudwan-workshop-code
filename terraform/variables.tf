@@ -52,7 +52,7 @@ variable "oregon_spoke_vpcs" {
     }
     "thirdparty" = {
       type                  = "thirdparty"
-      name                  = "thirdpary-us-west-2"
+      name                  = "thirdparty-us-west-2"
       number_azs            = 2
       cidr_block            = "10.11.0.0/16"
       workload_subnet_cidrs = ["10.11.0.0/24", "10.11.1.0/24"]
@@ -123,7 +123,7 @@ variable "stockholm_spoke_vpcs" {
     }
     "thirdparty" = {
       type                  = "thirdparty"
-      name                  = "thirdpary-us-west-2"
+      name                  = "thirdparty-eu-north-1"
       number_azs            = 2
       cidr_block            = "10.1.0.0/16"
       workload_subnet_cidrs = ["10.1.0.0/24", "10.1.1.0/24"]
